@@ -1,38 +1,182 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  min-height: 100vh;
+}
+
 .App {
   text-align: center;
+  padding: 30px;
+  color: #222;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.header {
+  position: relative;
+  margin-bottom: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.logo {
+  font-size: 50px;
+  color: #ffcc00;
+  animation: bounce 1.5s infinite;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+@keyframes bounce {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+h1 {
+  margin: 10px 0 5px;
+  font-size: 2rem;
+}
+
+p {
+  color: #333;
+  font-size: 1rem;
+}
+
+.sound-btn {
+  position: absolute;
+  top: 0;
+  right: 20px;
+  background: #fff;
+  border: 2px solid #ccc;
+  border-radius: 30px;
+  padding: 6px 12px;
+  cursor: pointer;
   display: flex;
-  flex-direction: column;
   align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+
+.generator {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 25px;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+.tabs {
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab {
+  background: #f3f3f3;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.tab.active {
+  background: #333;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.control {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+select, input {
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  font-size: 1rem;
+  width: 100px;
+}
+
+.generate-btn {
+  background: #00c9a7;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.3s;
+}
+
+.generate-btn:hover {
+  background: #00b393;
+}
+
+.status {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #444;
+}
+
+.preview-container {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.preview-container h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.pdf-preview {
+  width: 100%;
+  height: 500px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+}
+
+.download-btn {
+  margin-top: 15px;
+  background: linear-gradient(90deg, #ff9966, #ff5e62);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  width: 200px;
+  margin-left: auto;
+  margin-right: auto;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  transform: scale(1.05);
 }
